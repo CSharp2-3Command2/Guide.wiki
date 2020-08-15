@@ -1,1 +1,0 @@
-[Для просмотра книги в pdf, doc, docx, ppt и tiff формат](https://github.com/jawish/jquery.gdocviewer)
