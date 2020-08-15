@@ -1,1 +1,0 @@
-[для просмотр PDF файла в приложении](https://github.com/jawish/jquery.gdocviewer)
